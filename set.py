@@ -1,0 +1,36 @@
+# a={1,2,3,4}
+# b={1,2,5,6}
+# print(a&b)
+# print(a-b)
+# ab=a^b
+# print(ab)
+# print(a|b)
+# a={"apple","banana","orage","grape","mango"}
+# print(a)
+# b={"red","blue","yellow","green"}
+# print(b)
+# b.update(["white","violet"])
+# print(b)
+# c={1,2,3,4,5}
+# c.remove(3)
+# print(c)
+# c.discard(5)
+# print(c)
+# d={"sql","python","java","cpp"}
+# a=input("enter:")
+# if a in d:
+#     print("exist")
+# else:
+#     print("not")
+# e={"ernakulam","thrissur","kollam","alappuzha"}
+# print(len(e))
+# python={1,2,3,4,5}
+# java={6,7,8,9,1}
+# print(python|java)
+# print(python&java)
+# print(python-java)
+# print(python^java)
+# marks=[45,56,45,78,90,56,89]
+# a=set(marks)
+# print(a)
+
